@@ -6,18 +6,18 @@
 # Topics
 1. Arrays
 2. Binary Search
-3. Bits
-4. Dynamic Programming
-5. Graph
-6. LinkedList
-7. Multi-Array / Matrix
-8. Number Theory / Math
-9. Tree
-10. String
-11. Recursion
+3. Backtrack
+4. Bits
+5. Dynamic Programming
+6. Graph
+7. LinkedList
+8. Multi-Array / Matrix
+9. Number Theory / Math
+10. Tree
+11. String 
 12. Stack
-13. Sorting
-15. Queue
-16. Misc
+13. [Sorting](https://github.com/shubhodotcse/Programming-Interview/tree/master/Sorting)
+14. Queue
+15. Misc
 
 

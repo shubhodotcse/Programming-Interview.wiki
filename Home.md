@@ -16,7 +16,7 @@
 10. Tree
 11. String 
 12. Stack
-13. [Sorting](https://github.com/shubhodotcse/Programming-Interview/tree/master/Sorting)
+13. [Sorting](https://github.com/shubhodotcse/Programming-Interview/wiki/Sorting)
 14. Queue
 15. Misc
 

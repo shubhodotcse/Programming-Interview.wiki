@@ -1,0 +1,3 @@
+1. Implementation of Linear Linked List.[linearlinkedlist.cpp](https://github.com/shubhodotcse/Programming-Interview/edit/master/Linked-List/Implementation%20of%20Linear%20Linked%20list)
+2. Implementation of Doubly Linked List.[Doublylinkedlist.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Linked-List/implenention_doublyLinkedList.cpp)
+3. Reverse Doubly Linked List. [reversedoubly.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Linked-List/Reverse%20Doubly%20LL.cpp)

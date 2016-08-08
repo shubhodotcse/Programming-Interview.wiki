@@ -3,3 +3,5 @@
 3. Find height of binary tree. - [heightofTree.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Tree/heightofTree.cpp)
 4. Morris Inorder/preorder traversal of tree. - [Moris Traversal](https://github.com/shubhodotcse/Programming-Interview/blob/master/Tree/Moris%20Inorder.cpp)
 5. Huffman Coding - [hummancoding.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Tree/huffmancoding.cpp)
+6. Inorder / Preorder / Postorder Traversal [treetraversal.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Tree/treetraversal.cpp)
+7. Given a binary tree, return true if the tree has a root-to-leaf path such that adding up all the values along the path equals the given number. [rootToLeafSum.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Tree/root_to_leaf_sum_binary_tree.cpp)

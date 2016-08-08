@@ -1,0 +1,1 @@
+1. Given a binary tree check whether its a Binary Search Tree (BST) or not. [CheckBst.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Tree/checkBST.cpp)

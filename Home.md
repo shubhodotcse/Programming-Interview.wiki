@@ -12,7 +12,7 @@
 7. LinkedList
 8. Multi-Array / Matrix
 9. Number Theory / Math
-10. Tree
+10. [Tree](https://github.com/shubhodotcse/Programming-Interview/wiki/Tree)
 11. String 
 12. Stack
 13. [Sorting](https://github.com/shubhodotcse/Programming-Interview/wiki/Sorting)

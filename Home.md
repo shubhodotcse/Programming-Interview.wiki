@@ -5,7 +5,7 @@
 # Topics
 1. Arrays
 2. Binary Search
-3. Backtrack
+3. [Backtracking](https://github.com/shubhodotcse/Programming-Interview/tree/master/Backtracking)
 4. Bits
 5. [Dynamic Programming](https://github.com/shubhodotcse/Programming-Interview/wiki/Dynamic-Programming)
 6. Graph

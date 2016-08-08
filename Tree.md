@@ -1,5 +1,5 @@
 1. Given a binary tree check whether its a Binary Search Tree (BST) or not. -[CheckBst.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Tree/checkBST.cpp)
 2. Given 2 binary tree check whether these two are equal or not. - [equaltree.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Tree/EqualTree.cpp)
 3. Find height of binary tree. - [heightofTree.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Tree/heightofTree.cpp)
-4.Morris Inorder/preorder traversal of tree. - [Moris Traversal](https://github.com/shubhodotcse/Programming-Interview/blob/master/Tree/Moris%20Inorder.cpp)
-5.Huffman Coding - [hummancoding.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Tree/huffmancoding.cpp)
+4. Morris Inorder/preorder traversal of tree. - [Moris Traversal](https://github.com/shubhodotcse/Programming-Interview/blob/master/Tree/Moris%20Inorder.cpp)
+5. Huffman Coding - [hummancoding.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Tree/huffmancoding.cpp)

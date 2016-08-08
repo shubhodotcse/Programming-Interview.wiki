@@ -7,7 +7,7 @@
 2. Binary Search
 3. Backtrack
 4. Bits
-5. Dynamic Programming
+5. [Dynamic Programming](https://github.com/shubhodotcse/Programming-Interview/wiki/Dynamic-Programming)
 6. Graph
 7. LinkedList
 8. Multi-Array / Matrix

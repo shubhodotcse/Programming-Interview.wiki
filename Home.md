@@ -9,8 +9,8 @@
 3. Bits
 4. Dynamic Programming
 5. Graph
-6. LinkList
-7. Multi-Array
+6. LinkedList
+7. Multi-Array / Matrix
 8. Number Theory / Math
 9. Tree
 10. String

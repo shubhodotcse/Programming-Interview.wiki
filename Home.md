@@ -3,7 +3,7 @@
 * Skype: shubho.cse
 
 # Topics
-1. Arrays
+1. [Arrays](https://github.com/shubhodotcse/Programming-Interview/wiki/Arrays)
 2. Binary Search
 3. [Backtracking](https://github.com/shubhodotcse/Programming-Interview/tree/master/Backtracking)
 4. Bits

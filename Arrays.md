@@ -1,2 +1,3 @@
-1. Merge 2 sorted Array
-2. Maximum Sum Subarray of Array / Kadane’s Algorithm
+1. Given 2 Sorted array, Merge them in O(1) additional space - [merge2sortedarray.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/merge2sortedarray.cpp)
+2. Given an array find Maximum Sum Sub-array by using Kadane's Algorithm. - [kadane_algo.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/mss_kadane_algo.cpp)
+3. Given an array of n elements which contains elements from 0 to n-1, find repeating numbers in O(n) Time. - [findduplicatevalue.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/find%20duplicate%20value.cpp)

@@ -4,7 +4,7 @@
 
 # Topics
 1. [Arrays](https://github.com/shubhodotcse/Programming-Interview/wiki/Arrays)
-2. Binary Search
+2. [Binary Search](https://github.com/shubhodotcse/Programming-Interview/wiki/Binary-Search)
 3. [Backtracking](https://github.com/shubhodotcse/Programming-Interview/tree/master/Backtracking)
 4. Bits
 5. [Dynamic Programming](https://github.com/shubhodotcse/Programming-Interview/wiki/Dynamic-Programming)

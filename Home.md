@@ -3,7 +3,7 @@
 * Skype: shubho.cse
 
 
-# [Solved UVA Problem](https://github.com/shubhodotcse/UVA_Solution) - [UVA Handle: [shubho.cse](http://uhunt.felix-halim.net/id/209847)]
+# [Solved UVA Problem](https://github.com/shubhodotcse/UVA_Solution) - [[shubho.cse](http://uhunt.felix-halim.net/id/209847)]
 
 # Topics
 1. [Arrays](https://github.com/shubhodotcse/Programming-Interview/wiki/Arrays)

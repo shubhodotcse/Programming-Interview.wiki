@@ -11,7 +11,7 @@
 3. [Backtracking](https://github.com/shubhodotcse/Programming-Interview/tree/master/Backtracking)
 4. [Bits](https://github.com/shubhodotcse/Programming-Interview/wiki/Bits)
 5. [Dynamic Programming](https://github.com/shubhodotcse/Programming-Interview/wiki/Dynamic-Programming)
-6. Graph
+6. [Graph Theory](https://github.com/shubhodotcse/Programming-Interview/wiki/Graph)
 7. [Linked List](https://github.com/shubhodotcse/Programming-Interview/wiki/Linked-List)
 8. Multi-Array / Matrix
 9. Number Theory / Math

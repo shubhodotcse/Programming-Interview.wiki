@@ -1,0 +1,3 @@
+1. Find the Multiplication of two given NxN Matrix. - [matrixMultiplication.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Matrix/matrixMultiplication.cpp)
+2. Given a Matrix print the element of matrix in spiral order. - [matrixOnSpiralorder.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Matrix/matrixOnSpiralorder.cpp)
+3. Given a row wise and column wise sorted NxN Matrix , now search for a element on it in O(N) time. - [SearchOnSortedMatrix.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Matrix/SearchOnSortedMatrix.cpp)

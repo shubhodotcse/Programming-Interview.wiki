@@ -13,7 +13,7 @@
 5. [Dynamic Programming](https://github.com/shubhodotcse/Programming-Interview/wiki/Dynamic-Programming)
 6. [Graph Theory](https://github.com/shubhodotcse/Programming-Interview/wiki/Graph)
 7. [Linked List](https://github.com/shubhodotcse/Programming-Interview/wiki/Linked-List)
-8. Multi-Array / Matrix
+8. [Multi-Array / Matrix](https://github.com/shubhodotcse/Programming-Interview/wiki/Matrix)
 9. Number Theory / Math
 10. [Tree](https://github.com/shubhodotcse/Programming-Interview/wiki/Tree)
 11. String 

@@ -7,3 +7,4 @@
 7. Given a binary tree, return true if the tree has a root-to-leaf path such that adding up all the values along the path equals the given number. - [rootToLeafSum.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Tree/root_to_leaf_sum_binary_tree.cpp)
 8. Level Order Traverse - [levelOrderTraverse.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Tree/levelorderTravarse.cpp)
 9. Find Lowest Common Ancestor of two node - [LCA.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Tree/LCA.cpp) 
+10. Prefix Tree/ Trie - [Trie.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Tree/Trie.cpp)

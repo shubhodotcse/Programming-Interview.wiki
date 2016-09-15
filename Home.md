@@ -2,8 +2,9 @@
 * Mail: ishubhoshaha@gmail.com
 * Skype: shubho.cse
 
-
 # [Solved UVA Problem](https://github.com/shubhodotcse/UVA_Solution) - [[shubho.cse](http://uhunt.felix-halim.net/id/209847)]
+
+# [Solved lightOJ Problem](https://github.com/shubhodotcse/LightOJ_Solution)
 
 # Topics
 1. [Arrays](https://github.com/shubhodotcse/Programming-Interview/wiki/Arrays)

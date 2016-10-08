@@ -9,7 +9,7 @@
 # Topics
 1. [Arrays](https://github.com/shubhodotcse/Programming-Interview/wiki/Arrays)
 2. [Binary Search](https://github.com/shubhodotcse/Programming-Interview/wiki/Binary-Search)
-3. [Backtracking](https://github.com/shubhodotcse/Programming-Interview/tree/master/Backtracking)
+3. [Backtracking](https://github.com/shubhodotcse/Programming-Interview/wiki/Backtrack)
 4. [Bits](https://github.com/shubhodotcse/Programming-Interview/wiki/Bits)
 5. [Dynamic Programming](https://github.com/shubhodotcse/Programming-Interview/wiki/Dynamic-Programming)
 6. [Graph Theory](https://github.com/shubhodotcse/Programming-Interview/wiki/Graph)

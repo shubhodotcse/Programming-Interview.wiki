@@ -3,4 +3,5 @@
 3. Selection Sort - [SelectionSort.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Sorting/SelectionSort.cpp)
 4. Merge Sort - [Mergesort.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Sorting/MergeSort.cpp)
 5. Quick Sort - [QuickSort.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Sorting/QuickSort.cpp)
-6. Find kth smallest element from unsorted array. - [findKthSmallestElement.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Sorting/findKthSmallestElement.cpp)
+6. Counting Sort - [Counting Sort](https://github.com/shubhodotcse/Programming-Interview/blob/master/Sorting/countingsort.cpp)
+7. Find kth smallest element from unsorted array. - [findKthSmallestElement.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Sorting/findKthSmallestElement.cpp)

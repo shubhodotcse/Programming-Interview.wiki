@@ -1,1 +1,2 @@
 1. N-Queen Problem - [N-Queen](https://github.com/shubhodotcse/Programming-Interview/edit/master/Backtracking/N-Queen)
+2. Permutation Generator - [permutation_generator.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Backtracking/permutation_generator.cpp)

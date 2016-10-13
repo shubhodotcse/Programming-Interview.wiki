@@ -1,0 +1,3 @@
+1. Implementation of Stack using Linked List. - [stackwithLinkedlist.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Stack/stackwithLinkedlist.cpp)
+2. Parenthesis Balance using stack - [ParenthesisBalance.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Stack/ParenthesisBalance.cpp)
+3. Find minimum value from stack in O(1) time - [MinFromStack.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Stack/MinFromStack.cpp)

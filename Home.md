@@ -18,7 +18,7 @@
 9. Number Theory / Math
 10. [Tree](https://github.com/shubhodotcse/Programming-Interview/wiki/Tree)
 11. String 
-12. Stack
+12. [Stack](https://github.com/shubhodotcse/Programming-Interview/wiki/Stack)
 13. [Sorting](https://github.com/shubhodotcse/Programming-Interview/wiki/Sorting)
 14. Queue
 15. Misc

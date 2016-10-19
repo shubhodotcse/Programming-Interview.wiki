@@ -4,3 +4,4 @@
 4. Given an array which holds the values of of height of **histogram**. Now Find the largest area of rectangle formed by some contiguous histograms. - [histogram.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/Histogram.cpp)
 5. **Generate power set** from given array - [powerset.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/powerset.cpp)
 6. Given an array A size of n. **Find an Equilibrium Index i** where A[0]+A[1]+...+A[i-1] == A[i+1]+A[i+2]+...+A[n-1] - [equilibrium_index.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/equilibrium_index.cpp)
+7. Given an array A and number N. **Find pairs from A whose sum is exactly N**. - [PairThatMake_N.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/PairThatMake_N.cpp)

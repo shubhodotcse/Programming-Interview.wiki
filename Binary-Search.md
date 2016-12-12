@@ -1,3 +1,3 @@
-1. Binary Search Implementation - [binarySearch.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Binary-Search/binarySearch.cpp)
+1. Binary Search Implementation - [binarySearch.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Binary-Search/binarySearch.cpp) | [binarySearch.py](https://github.com/shubhodotcse/Programming-Interview/blob/master/Binary-Search/BinarySearch.py)
 2. Count occurrence of a number using Binary Search - [RotationCountOnArray.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Binary-Search/findOccurenceOfNumber.cpp)
 3. Find how many times a sorted array is rotated - [findOccurenceOfNumber.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Binary-Search/findOccurenceOfNumber.cpp)

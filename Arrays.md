@@ -1,6 +1,7 @@
 1. Given **2 Sorted array, Merge them in O(1) additional space** - [merge2sortedarray.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/merge2sortedarray.cpp)
 2. Given an array **find Maximum Sum Sub-array** 
-       * **Kadane's Algorithm**. - [kadane_algo.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/mss_kadane_algo.cpp)
+       * **Kadane's Algorithm** - [kadane_algo.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/mss_kadane_algo.cpp)
+       * **Divide & Conquer Approach to find Maximum Sub Array(MSS)** - [MSS_D&Q.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/MSS_%20D%26Q.cpp)
 3. Given an array of n elements which contains elements from 0 to n-1, **find repeating numbers in O(n) Time**. - [findduplicatevalue.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/find%20duplicate%20value.cpp)
 4. Given an array which holds the values of of height of **histogram**. Now Find the largest area of rectangle formed by some contiguous histograms. - [histogram.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/Histogram.cpp)
 5. **Generate power set** from given array - [powerset.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/powerset.cpp)

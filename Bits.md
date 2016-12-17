@@ -5,3 +5,4 @@
 5. Reverse the bit of an Unsigned Integer - [BitReverseofInteger.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Bits/BitReverseofInteger.cpp)
 6. Given a number check it whether its Power of 2 or not - [powerOf2.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Bits/powerOf2.cpp)
 7. Given an Integer number, count number of set bits in binary representation. - [CountSetBit.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Bits/CountSetBit.cpp)
+8. Subtract 2 integer Numbers without using any arithmetic numbers - [subtruct2Number.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Bits/subtruct2Number.cpp)

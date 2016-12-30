@@ -8,3 +8,4 @@
 6. Given an array A size of n. Find an Equilibrium Index i where A[0]+A[1]+...+A[i-1] == A[i+1]+A[i+2]+...+A[n-1] - [equilibrium_index.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/equilibrium_index.cpp)
 7. Given an array A and number N. Find pairs from A whose sum is exactly N. - [PairThatMake_N.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/PairThatMake_N.cpp)
 8. Given an array 'A' and a number N. Find all pairs of numbers such that A[i] + A[j] + A[k] = N. - [TripletSum.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/TripletSum.cpp)
+9. Given 2 sorted arrays A and B. Find union & intersection of A and B. [union_intersection.py](https://github.com/shubhodotcse/Programming-Interview/blob/master/Arrays/union_intersection.py)

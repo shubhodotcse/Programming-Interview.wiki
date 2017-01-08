@@ -1,3 +1,3 @@
-1. N-Queen Problem - [N-Queen.cpp](https://github.com/shubhodotcse/Programming-Interview/edit/master/Backtracking/N-Queen) [N-Queen.py](https://github.com/shubhodotcse/Exploring-Python/blob/master/nqueen.py)
+1. N-Queen Problem - [N-Queen.cpp](https://github.com/shubhodotcse/Programming-Interview/edit/master/Backtracking/N-Queen) || [N-Queen.py](https://github.com/shubhodotcse/Exploring-Python/blob/master/nqueen.py)
 2. Permutation Generator - [permutation_generator.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Backtracking/permutation_generator.cpp)
 3. Given an array of Positive numbers. Find if there exist a subset whose sum is equal to given sum. - [SubsetSum.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Backtracking/SubsetSum.cpp)

@@ -1,3 +1,4 @@
 1. Binary Search Implementation - [binarySearch.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Binary-Search/binarySearch.cpp) | [binarySearch.py](https://github.com/shubhodotcse/Learing-Python/blob/master/Binary%20Search.py)
 2. Count occurrence of a number using Binary Search - [RotationCountOnArray.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Binary-Search/findOccurenceOfNumber.cpp)
 3. Find how many times a sorted array is rotated - [findOccurenceOfNumber.cpp](https://github.com/shubhodotcse/Programming-Interview/blob/master/Binary-Search/findOccurenceOfNumber.cpp)
+4. Given an array that represents elements of arithmetic progression in order where one element is missing. Find the missing element. - [MissingElementInAP.py](https://github.com/shubhodotcse/Programming-Interview/blob/master/Binary-Search/MissingElementInAP.py)
